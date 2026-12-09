@@ -179,7 +179,7 @@ Two separate threshold values are used to prevent frequent switching of the stre
     delay(1000);
     }
 ## Circuit Connections
-<img width="947" height="840" alt="image" src="https://github.com/user-attachments/assets/3d210364-e94c-4bc1-bb0f-ead67388902e" />
+<img width="1042" height="656" alt="Screenshot 2026-12-09 111835" src="https://github.com/user-attachments/assets/636c9dd3-1c7a-4625-9c26-64260296f4c5" />
 
 ### Potentiometer – LDR Simulation
 
@@ -262,6 +262,7 @@ GND  -----| GND           |
 ---
 
 ## Expected Output
+<img width="1055" height="253" alt="Screenshot 2026-12-09 111843" src="https://github.com/user-attachments/assets/07883f4f-e294-4641-b6b0-9c812529b5af" />
 
 ### Bright Condition
 
